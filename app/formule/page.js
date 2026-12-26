@@ -110,7 +110,7 @@ const FORMULE_DATA = [
         {ime:"Jednadžba tanke leće",       f:"1/f = 1/d_o + 1/d_i",                           opis:"f = žarišna daljina"},
       ]},
       {naziv:"Moderna fizika", formule:[
-        {ime:"Fotoelektrični efekt",       f:"E = hf = hc/λ",                                 opis:"h = 6.626×10⁻³⁴ J·s"},
+        {ime:"Fotoelektrični efekt",       f:"hf = Wᵢ + E_k,max,   E_fotona = hf = hc/λ",                                 opis:"Wᵢ = izlazni rad, h = 6.626×10⁻³⁴ J·s"},
         {ime:"Masa i energija",            f:"E = mc²",                                        opis:"Einsteinova formula"},
         {ime:"Heisenbergov princip",       f:"Δx·Δp ≥ ℏ/2",                                  opis:"ℏ = h/2π"},
         {ime:"Radioaktivni raspad",        f:"N(t) = N₀·e^(-λt)",                             opis:"λ = konstanta raspada"},
@@ -134,7 +134,7 @@ const FORMULE_DATA = [
         {ime:"Prinos reakcije",            f:"η = n_stvarno/n_teorijsko · 100%",              opis:"Stvarni vs. teoretski prinos"},
       ]},
       {naziv:"Kiseline, baze i pH", formule:[
-        {ime:"pH definicija",              f:"pH = -log[H⁺]",                                 opis:"[H⁺] u mol/L, pH ∈ (0,14)"},
+        {ime:"pH definicija",              f:"pH = -log[H⁺]",                                 opis:"[H⁺] u mol/L; pri 25 °C najčešće 0–14, može i izvan"},
         {ime:"pOH i veza s pH",            f:"pOH = -log[OH⁻],   pH + pOH = 14",             opis:"Na 25°C"},
         {ime:"Ionski produkt vode",        f:"Kw = [H⁺][OH⁻] = 10⁻¹⁴  (25°C)",              opis:"Kw = 10⁻¹⁴ pri 25°C"},
         {ime:"Neutralizacija",             f:"kiselina + baza → sol + voda",                  opis:"HCl + NaOH → NaCl + H₂O"},
@@ -153,7 +153,7 @@ const FORMULE_DATA = [
         {ime:"Hessov zakon",               f:"ΔH = Σ ΔHf(produkti) - Σ ΔHf(reaktanti)",      opis:"Standardne entalpije nastajanja"},
         {ime:"Toplina reakcije",           f:"q = m·c·ΔT = n·ΔH",                            opis:"Kalorimetrija"},
         {ime:"Egzotermna reakcija",        f:"ΔH < 0 — oslobađa toplinu",                     opis:"Gorenje, neutralizacija..."},
-        {ime:"Endotermna reakcija",        f:"ΔH > 0 — prima toplinu",                        opis:"Fotosinteza, topljenje..."},
+        {ime:"Endotermna reakcija",        f:"ΔH > 0 — prima toplinu",                        opis:"Fotosinteza, taljenje..."},
       ]},
     ]
   },
