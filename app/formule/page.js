@@ -1,5 +1,6 @@
 'use client'
 import { useState } from 'react'
+import Link from 'next/link'
 import { usePageTracking } from '@/lib/hooks/usePageTracking'
 
 const FORMULE_DATA = [
@@ -223,6 +224,7 @@ export default function Formule() {
           <div style={{fontSize:11, fontWeight:600, letterSpacing:".14em", textTransform:"uppercase", color:"var(--muted)", marginBottom:8}}>Besplatno · bez registracije</div>
           <h1 style={{fontFamily:"var(--fh)", fontSize:"clamp(28px,4vw,48px)", fontWeight:900, marginBottom:8}}>Formule za maturu</h1>
           <p style={{color:"var(--muted)", fontSize:15, lineHeight:1.7}}>Sve formule na jednom mjestu. Matematika, Fizika, Kemija i Biologija.</p>
+          <p style={{marginTop:8, fontSize:14}}><Link href="/atlas" style={{color:"var(--blue)", fontWeight:600}}>Maturalni Atlas (Pro): formule, zamke i primjeri iz matematike →</Link></p>
         </div>
 
         {/* Predmet tabovi */}
@@ -240,10 +242,10 @@ export default function Formule() {
           ))}
         </div>
 
-        <div style={{display:"grid", gridTemplateColumns:"220px 1fr", gap:20, alignItems:"start"}}>
+        <div style={{display:"flex", flexWrap:"wrap", gap:20, alignItems:"flex-start"}}>
 
           {/* Sidebar */}
-          <div style={{background:"var(--s1)", border:"1px solid var(--bdr)", borderRadius:14, padding:"14px", position:"sticky", top:78}}>
+          <div style={{background:"var(--s1)", border:"1px solid var(--bdr)", borderRadius:14, padding:"14px", flex:"1 1 220px", maxWidth:"100%"}}>
             <div style={{fontSize:11, fontWeight:700, letterSpacing:".08em", textTransform:"uppercase", color:"var(--muted)", marginBottom:12, paddingLeft:4}}>
               {pred.name} · {allFormule} formula
             </div>
@@ -268,7 +270,7 @@ export default function Formule() {
           </div>
 
           {/* Sadržaj */}
-          <div style={{display:"flex", flexDirection:"column", gap:12}}>
+          <div style={{display:"flex", flexDirection:"column", gap:12, flex:"999 1 360px", minWidth:0}}>
             {filtered.map((kat, ki) => (
               <div key={ki}>
                 {(search || filtered.length > 1) && (
